@@ -1,0 +1,241 @@
+🐼 Pandas 7-Day Roadmap (1 Hour / Day)
+🔹 Day 1 – Pandas Foundations (Data Handling Basics)
+
+Goal: Get comfortable with pandas objects & basic operations
+
+⏱️ 0–20 min (Concepts)
+
+What is Pandas & why it’s used
+
+Series vs DataFrame
+
+Creating DataFrames:
+
+From dict
+
+From list
+
+From CSV
+
+head(), tail(), info(), describe()
+
+
+Index & columns basics
+
+⏱️ 20–60 min (Practice)
+
+Load a CSV (sample sales or employee data)
+
+Explore data using:
+
+df.head()
+df.info()
+df.describe()
+
+
+Rename columns
+
+Change index
+
+Save DataFrame to CSV
+
+📌 Real-world use case:
+Initial data exploration when you receive raw data from DB / API / Excel
+
+
+
+🔹 Day 2 – Data Selection & Filtering (Very Important)
+
+Goal: Extract exactly what you need from data
+
+⏱️ 0–20 min (Concepts)
+
+Column selection (df['col'], df[['c1','c2']])
+
+Row selection:
+
+loc[]
+
+iloc[]
+
+Conditional filtering
+
+Boolean indexing
+
+⏱️ 20–60 min (Practice)
+
+Filter employees with salary > X
+
+Select rows by index range
+
+Combine conditions (&, |)
+
+Check null values using isnull()
+
+📌 Real-world use case:
+Filtering test execution logs, API response data, or bug reports
+
+
+
+🔹 Day 3 – Data Cleaning & Preprocessing
+
+Goal: Prepare messy real-world data
+
+⏱️ 0–25 min (Concepts)
+
+Handling missing values:
+
+dropna()
+
+fillna()
+
+Removing duplicates
+
+Type conversion (astype)
+
+String operations (str.lower(), str.contains())
+
+⏱️ 25–60 min (Practice)
+
+Clean a dataset with null values
+
+Convert date columns to datetime
+
+Clean inconsistent string values
+
+Remove duplicate records
+
+📌 Real-world use case:
+Cleaning API payload data, automation test results, CSV exports
+
+
+
+🔹 Day 4 – Aggregation & GroupBy (Power of Pandas)
+
+Goal: Analyze data like a pro
+
+⏱️ 0–25 min (Concepts)
+
+groupby()
+
+Aggregation functions:
+
+sum(), mean(), count(), min(), max()
+
+Multiple aggregations
+
+value_counts()
+
+⏱️ 25–60 min (Practice)
+
+Group sales by region
+
+Count test cases per status
+
+Find average response time per API
+
+Sort aggregated results
+
+📌 Real-world use case:
+Test metrics, performance analysis, reporting dashboards
+
+
+
+🔹 Day 5 – Merging, Joining & Concatenation
+
+Goal: Work with multiple datasets
+
+⏱️ 0–20 min (Concepts)
+
+merge() (inner, left, right, outer)
+
+concat() (row-wise & column-wise)
+
+Join on keys
+
+⏱️ 20–60 min (Practice)
+
+Merge employee & department data
+
+Join test cases with execution results
+
+Append monthly CSV files
+
+📌 Real-world use case:
+Combining test results with metadata, API logs with user info
+
+
+
+🔹 Day 6 – DateTime, Apply & Lambda
+
+Goal: Advanced transformations
+
+⏱️ 0–25 min (Concepts)
+
+to_datetime()
+
+Date extraction (year, month, day)
+
+apply()
+
+lambda functions
+
+Creating new columns
+
+⏱️ 25–60 min (Practice)
+
+Create derived columns (status flag, duration bucket)
+
+Extract day/month from timestamp
+
+Apply custom logic to columns
+
+📌 Real-world use case:
+Time-based test analysis, SLA calculation, response-time bucketing
+
+
+
+🔹 Day 7 – Mini Project + Best Practices
+
+Goal: Solidify everything you learned
+
+⏱️ 0–15 min (Best Practices)
+
+Chained operations
+
+Avoid loops (vectorization)
+
+Performance tips
+
+Common pandas mistakes
+
+⏱️ 15–60 min (Mini Project)
+Project ideas (pick one):
+
+Test Execution Report Analyzer
+
+API Response Time Analyzer
+
+Sales Performance Dashboard (basic)
+
+Bug Trend Analysis
+
+Deliverables:
+
+Load CSV
+
+Clean data
+
+Filter
+
+Group & aggregate
+
+Export final report
+
+🎯 Outcome After 7 Days
+
+You will be able to:
+✅ Confidently read & clean datasets
+✅ Analyze data using groupby & aggregation
+✅ Merge multiple data sources
+✅ Use pandas in automation testing, ML preprocessing, and reporting

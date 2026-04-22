@@ -1,0 +1,56 @@
+🧱 Stage 1: NumPy Foundations (2–3 weeks)
+NumPy is the backbone of ML — almost all ML frameworks rely on it internally.
+
+✅ 1. Understanding the NumPy Array
+Learn:
+
+ndarray structure
+Shapes and dimensions (shape, ndim, size)
+Data types (dtype, astype)
+
+Practice:
+Pythonimport numpy as nparr = np.array([[1,2,3],[4,5,6]])print(arr.shape, arr.ndim, arr.dtype)Show more lines
+
+✅ 2. Array Creation Techniques
+
+arange, linspace, zeros, ones, eye, full
+Random data: random.rand, random.randn
+
+Why important for ML?
+
+Used for creating synthetic datasets
+Weight initialization in neural networks
+
+
+✅ 3. Indexing, Slicing, Masking
+
+Boolean indexing
+Fancy indexing
+
+This directly translates to selecting training samples.
+
+✅ 4. Mathematical & Statistical Operations
+Key functions:
+
+sum, mean, std, var, argmax, argmin
+Dot product → core to neural networks
+Broadcasting → allows fast vectorized operations
+
+
+✅ 5. Linear Algebra Module
+Learn:
+
+np.dot, np.matmul,
+np.linalg.inv, np.linalg.det, np.linalg.eig
+
+Used heavily in:
+
+Gradient descent
+PCA
+Matrix factorizations
+
+
+✅ NumPy Mini‑Projects
+✅ Implement linear regression from scratch using NumPy
+✅ Build a simple gradient descent function
+✅ Create synthetic ML datasets manually
