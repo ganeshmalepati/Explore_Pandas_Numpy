@@ -1,0 +1,310 @@
+Date,Tech,Topic,Concept,Completion,Notes
+2026-04-03,Python,Coding Practices,"String, List, Dictionary, Tuple",20,
+2026-04-03,Gen AI,ML Models,Logistic Regression (Supervised Learning Model),50,"I have done a mini project with logistic regression. I worked on spam detection in OTP. Where we can predict an OTP is SPAM (1) or HAM (0). 
+The workflow is like: - 
+Import the dependency --Download stop words -- Add related Data-Set -- Clean Data-Set -- Convert Word2Vector -- Train and spilt the Data -- Add model (Sequential) -- Compile the model -- Then fix the model -- Now the model will Predict the Output.
+
+Dependency Used: - Pandas, NumPy, TensorFlow, SK-learn
+Models: - Sequential 
+Layers: - Dense
+Optimizer: - Adam
+Loss Function: - Binary_Cross_Entropy
+Word-Vector: - TF-IDF-Vectorizer"
+2026-04-05,Pytest,"Py-test vs Unit-test, Py-Test Auto-Discovery, Assertions, Fixtures (Scope of fixtures)","Main Focus on Fixtures (Scope = Function, Class, Module, Session, Auto-use, Fixture-Dependency, Parametarized fixtures)",25,"Py-test Overview
+----------------------
+Understanding Pytest as a testing framework used for writing simple and scalable test cases in Python.
+Awareness of its advantages such as minimal boilerplate, powerful features, and easy integration.
+
+Auto Test Discovery
+--------------------------
+Knowledge of Pytest’s auto test‑discovery rules for identifying test files, classes, and test functions.
+Familiarity with naming conventions like test_*.py, *_test.py, and test_ prefixed functions.
+
+Assertions
+--------------
+Usage of different types of assertions to validate expected vs actual outcomes.
+Understanding how Pytest’s built‑in assertions provide clear and detailed failure reports.
+
+Fixtures
+----------
+Understanding fixtures as a mechanism to handle test setup and teardown.
+Knowledge of different fixture scopes (function, class, module, session).
+Practical usage of fixtures for managing test data, configurations, and reusable resources in real‑world scenarios."
+2026-04-06,Pytest,"Confest file, Built-in Markers, Parameterize Marker, Pytest.ini file","Built-In Markers (skip, skip-if, x-fail, parameterazie), Pytest.ini configurational file.",50,"✅ Autouse Fixtures
+Knowledge of autouse=True fixtures that are automatically applied to tests without explicit invocation.
+Useful for common setup/cleanup tasks like environment setup, logging, or preconditions.
+
+✅ Parameterized Fixtures
+Ability to run the same test logic with multiple data sets using fixture parameterization.
+Helps in improving test coverage while reducing code duplication.
+
+✅ Conftest File
+Understanding the purpose of conftest.py for managing shared fixtures.
+Knowledge of local conftest (applies to a specific folder) and global conftest (applies across the test suite).
+Enables centralized fixture management and cleaner test files.
+
+✅ Global and Local Fixtures
+Understanding the difference between global fixtures (available across projects) and local fixtures (limited to specific modules or directories).
+Helps control fixture scope and usage effectively.
+
+✅ Markers (Built‑in and Custom)
+Familiarity with Pytest built‑in markers such as @pytest.mark.smoke, @pytest.mark.regression, etc.
+Ability to create and use custom markers for test categorization and selective execution.
+
+✅ Marker Registration (pytest.ini)
+Understanding why custom markers must be registered in pytest.ini.
+Helps avoid warnings and ensures consistent test execution across environments.
+Also used to define environment details and Pytest configurations.
+
+✅ Parameterization in Markers
+Knowledge of parameterizing tests using markers to run the same test with multiple input values.
+Useful for data‑driven testing and improving test scalability."
+2026-04-06,Pytest,"Logging (LOGS), Py-test Plugins","Logging Levels, Plugins like x-dist., pytest-cov, html reports, retry mechanism in pytest",30,"✅ Logging and Logging Levels
+Understanding the importance of logging for tracking test execution and debugging failures.
+Knowledge of different logging levels such as DEBUG, INFO, WARNING, ERROR, and CRITICAL.
+Practical usage of logging to capture meaningful runtime information during test execution.
+
+✅ Py-test Plugins
+Familiarity with commonly used Pytest plugins to enhance test execution and reporting.
+pytest‑xdist: Used for parallel test execution to reduce overall execution time.
+pytest‑cov: Used for measuring code coverage and identifying untested areas.
+pytest‑html: Used for generating detailed and user‑friendly HTML test reports.
+
+✅ Retry and Flaky Test Handling
+Understanding flaky tests and their impact on test reliability.
+Knowledge of retry mechanisms using plugins like pytest‑rerunfailures.
+Ability to configure retries for unstable tests to improve test stability while identifying root causes."
+2026-04-07,Selenium (UI Automation),"Selenium WebDriver, Locating Elements, Performing Actions, Handling waits, Handling Alerts","Locating Elements (ID, Class, Name, CSS Selector, X-path)",0,
+2026-04-07,Selenium,"Selenium WebDriver, Locating Elements, Performing Actions, Handling waits, Handling Alerts","Locating Elements (ID, Class, Name, CSS Selector, X-path). ",50,"✅ Selenium WebDriver
+Understanding Selenium WebDriver as a tool for automating web applications across different browsers.
+Knowledge of WebDriver architecture and how it interacts with browsers to execute test scripts.
+
+✅ Locating Elements
+Familiarity with different locator strategies such as ID, Name, ClassName, TagName, LinkText, PartialLinkText, CSS Selector, and XPath.
+Ability to choose efficient and reliable locators for stable automation.
+
+✅ Performing Actions
+Experience with performing user interactions like click, send keys, clear text, and submit.
+Knowledge of advanced user interactions using the Actions class (mouse hover, drag and drop, double‑click, right‑click).
+
+✅ Handling Waits
+Understanding the importance of synchronization in Selenium tests.
+Knowledge of different types of waits: implicit wait, explicit wait, and fluent wait.
+Ability to handle dynamic elements and improve test reliability using appropriate wait strategies.
+
+✅ Handling Alerts
+Experience in handling JavaScript alerts, confirmations, and prompts.
+Knowledge of alert actions such as accept, dismiss, and retrieving alert text."
+2026-04-07,Selenium,"Handling Frames, i-frames, Windows. Working Dropdowns and CheckBoxes.","switch_to,iframes, switch_to.window_handles and other selenium methods to get interact with frames, windows, dropdowns and checkbox.",70,"✅ Frames and Windows
+Understanding how to handle multiple frames/iframes within a web page.
+Knowledge of switching between frames using index, name, or WebElement.
+Experience in handling multiple browser windows or tabs using window handles.
+Ability to switch control between parent and child windows during test execution.
+
+✅ Working with Dropdowns
+Familiarity with handling dropdown elements using the Select class.
+Experience with selecting options by visible text, value, and index.
+Understanding how to handle both static and dynamic dropdowns.
+
+✅ Working with Checkboxes
+Knowledge of identifying and interacting with checkbox elements.
+Ability to verify checkbox states (selected/unselected).
+Experience in selecting single or multiple checkboxes based on test requirements."
+2026-04-08,Selenium,"Action Chains, Taking Screenshots, Dynamic Elements",✅ ActionChains (hover & drag‑drop) ✅ Explicit waits for dynamic elements ✅ Screenshot on failure,50,"✅ Action Chains (Advanced User Interactions)
+
+Understanding the use of ActionChains for handling complex mouse and keyboard interactions.
+Experience with mouse hover using move_to_element.
+Handling right‑click actions using context_click.
+Performing double‑click operations.
+Implementing drag‑and‑drop functionality.
+Using click‑and‑hold actions for advanced interactions.
+Working with keyboard actions using Keys (e.g., Enter, Tab, Control).
+Chaining multiple actions together for seamless execution.
+Executing actions using the  .perform() method.
+
+✅ Taking Screenshots
+
+Capturing full‑page screenshots for debugging and reporting.
+Taking screenshots of specific web elements.
+Capturing screenshots automatically on test failure.
+Saving screenshots with timestamps for better traceability.
+Taking screenshots while running tests in headless mode.
+Integrating screenshot capture with Pytest execution.
+Implementing proper screenshot storage structure and naming strategy.
+
+✅ Handling Dynamic Elements
+
+Understanding challenges with dynamic IDs and attributes.
+Using explicit waits (WebDriverWait) for reliable synchronization.
+Handling AJAX‑loaded elements effectively.
+Managing StaleElementReferenceException.
+Using dynamic XPath functions like contains() and starts-with().
+Differentiating between waiting for element visibility vs presence.
+Handling loading spinners and page loaders.
+Implementing retry logic to stabilize flaky dynamic elements."
+2026-04-08,Pandas ,"Pandas Foundations, Data Selection & Filtering, Data Cleaning & Preprocessing, Aggregation & GroupBy, Merging, Joining & Concatenation, ","PF (Series, Data-Frames, Read CSV data, Indexes, Common Methods like head(), tail(), describe(), info()), Row Selection loc[], iloc[], Data Cleaning like dropna(), fillna(), and Other concepts.",80,"✅ Day 1 – Pandas Foundations (Data Handling Basics)
+Goal: Get comfortable with Pandas objects and basic operations
+Introduction to Pandas and its use cases
+Understanding Series vs DataFrame
+Creating DataFrames:
+From dictionary
+From list
+From CSV files
+
+Basic exploration methods:
+head(), tail(), info(), describe()
+Index and column basics
+Renaming columns, changing index
+Saving DataFrame to CSV
+📌 Real‑world use case: Initial exploration of raw data from DB, API, or Excel
+
+✅ Day 2 – Data Selection & Filtering
+Goal: Extract relevant data efficiently
+Column selection (df['col'], df[['c1','c2']])
+Row selection using:
+loc[]
+iloc[]
+Conditional filtering and Boolean indexing
+Checking null values using isnull()
+📌 Real‑world use case: Filtering test logs, API responses, bug reports
+
+✅ Day 3 – Data Cleaning & Preprocessing
+Goal: Prepare messy real‑world datasets
+Handling missing values:
+dropna()
+fillna()
+Removing duplicate records
+Data type conversion using astype()
+String operations (str.lower(), str.contains())
+Date and time conversion
+📌 Real‑world use case: Cleaning automation results, API payloads, CSV exports
+
+✅ Day 4 – Aggregation & GroupBy
+Goal: Perform meaningful data analysis
+Using groupby() for aggregation
+Aggregation functions:
+sum(), mean(), count(), min(), max()
+Multiple aggregations
+Using value_counts()
+Sorting aggregated results
+📌 Real‑world use case: Test metrics analysis, performance reports, dashboards
+
+✅ Day 5 – Merging, Joining & Concatenation
+Goal: Work with multiple datasets
+Merging DataFrames using merge():
+Inner, Left, Right, Outer joins
+Concatenating DataFrames using concat()
+Joining datasets on keys
+📌 Real‑world use case: Combining test results with metadata or user/API logs"
+2026-04-10,Gen AI,NLP (Natural Language Processing),"Tokenization, Stemming, Lemmatization and Removing Stop Words. Text-Preprocessing Techniques",60,"Raw text must first be converted into tokens (tokenization / chunking) so that it can be processed by AI models.
+Text normalization is performed using stemming or lemmatization to reduce words to their base or root form.
+Stop words are identified and removed to eliminate unnecessary noise from the text.
+The NLTK library is commonly used in Python to perform tokenization, normalization, and stop‑word removal.
+After cleaning, text is converted into numerical form using vectorization techniques.
+Common text vectorization methods include:
+
+One‑Hot Encoding
+Bag of Words (BoW)
+N‑Grams
+TF‑IDF
+Word Embeddings such as Word2Vec, Skip‑Gram, and CBOW
+
+
+Converting text into vectors allows AI models to understand and process numerical data.
+These steps represent Stage One of Generative AI, enabling models to understand the meaning of text and generate responses."
+2026-04-13,Machine Learning(ML),,,0,
+2026-04-13,Machine Learning (ML),"ML Paradigms Comparison, Model Evaluation Metrics, Learning Curves - (Good Fit, Underfitting, Overfitting),  ML Workflow, MLOps Perspective on Key Terminology","(Supervised, Unsupervised, Reinforcement), (Classification & Regression), ",70,"✅ 2. ML Paradigms Comparison (Supervised, Unsupervised, Reinforcement)
+Compares ML paradigms based on data type, goal, and examples.
+Supervised → labeled data, prediction tasks.
+Unsupervised → unlabeled data, pattern discovery.
+Reinforcement → feedback‑based learning, strategy optimization.
+Highlights that hybrid approaches are common in real systems.
+
+✅ 3. Model Evaluation Metrics (Classification & Regression)
+Lists key classification metrics: Accuracy, Precision, Recall, F1‑Score.
+Lists regression metrics: MAE, RMSE, R² Score.
+Emphasizes selecting metrics based on problem type and business impact.
+Used to compare models, tune parameters, and validate performance.
+Core step in ML and GenAI model assessment.
+
+
+✅ 4. Learning Curves – Good Fit
+Training and validation errors decrease and converge.
+Small gap indicates good generalization.
+Model balances bias and variance effectively.
+Suitable for deployment with minor tuning.
+Represents the ideal ML model behavior.
+
+
+✅ 5. Learning Curves – Underfitting
+Training and validation errors remain high and flat.
+Model is too simple to capture patterns.
+Small gap but poor performance overall.
+Needs higher model complexity or better features.
+Indicates high bias, low variance.
+
+✅ 6. Learning Curves – Overfitting
+Training error becomes very low.
+Validation error increases after a point.
+Gap between curves grows significantly.
+Model memorizes data instead of generalizing.
+Requires regularization, simplification, or more data.
+
+✅ 7. ML Workflow in Practice
+Describes end‑to‑end ML lifecycle.
+Data collection & preparation directly affect performance.
+Model development starts simple, then increases complexity.
+Optimization handles underfitting/overfitting.
+Deployment includes monitoring and retraining.
+
+✅ 8. MLOps Perspective on Key Terminology
+Translates ML concepts into production‑ready practices.
+Features and datasets are versioned and reproducible.
+Training is automated and orchestrated.
+Metrics and experiments are logged and visualized.
+Models are tracked via registries and lineage."
+2026-04-14,Gen AI,"RAG, Fine‑Tuning, LLM Limitations","Specialized Training Phase, Context Window & Token Limit",60,"✅ 1. RAG – How It Works (Simple Terms)
+Explains the Retrieval‑Augmented Generation (RAG) workflow.
+User query triggers a search over reliable external sources.
+Retrieved information is injected into the LLM prompt.
+LLM generates responses grounded in retrieved, up‑to‑date data.
+Key benefit: reduces hallucination and improves accuracy.                                                                                                                                                                                                                                                                                                          ----------------------------------------------------------------------------------------------------------------------------✅ 9. Fine‑Tuning – Specialized Training Phase
+
+Fine‑tuning adapts a pre‑trained model for a specific task.
+Uses domain‑specific examples and data.
+Faster and cheaper than training from scratch.
+Produces a specialized, task‑focused model.
+Common in enterprise GenAI systems.
+
+✅ 10. LLM Limitations – Context Window & Token Limit
+
+Context window defines how much text an LLM can process at once.
+Acts like short‑term memory.
+Older information is dropped when limits are exceeded.
+Affects long conversations and large documents.
+Solved using chunking, summarization, and RAG.
+
+✅ Overall Key Takeaway
+
+All images together form a complete AI/ML learning narrative:
+From ML fundamentals → evaluation → deployment → MLOps → GenAI
+Highlights model behavior, limitations, optimization, and production readiness
+Strong foundation for AI Engineer, GenAI, and Agentic AI roles"
+2026-04-15,PyTorch,Py-torch Basic Foundations,"torch.tensor, zeros, ones, and rand and other related basic methods for the foundations.",60,"🔥 Core Fundamentals (Non‑Negotiable)
+✅ 1. Tensors (Very Important)
+Tensors are the core data structure in Py-Torch, similar to NumPy arrays but GPU‑enabled.
+Creation methods include torch.tensor, zeros, ones, and rand.
+Common operations: broadcasting, slicing, reshaping.
+Tensors can be moved between CPU and GPU using .to(device).
+Key understanding: Py-Torch tensors support automatic differentiation, unlike NumPy.
+
+✅ 2. Autograd (Backpropagation Engine)
+Auto-grad enables automatic gradient computation for tensors.
+requires_grad=True tracks operations for gradient calculation.
+.backward() computes gradients via backpropagation.
+torch.no_grad() disables gradient tracking for inference.
+Must understand the computational graph and how gradient flow works through it.
+
+✅ Key Must‑Know Comparisons
+NumPy vs PyTorch tensors: PyTorch supports GPU + autograd; NumPy does not.
+CPU vs GPU tensors: GPU tensors enable faster computation for large models but require explicit device transfer."
